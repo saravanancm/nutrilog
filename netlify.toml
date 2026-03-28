@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# All environment variables are set in the Netlify UI → Site Settings → Environment Variables
+# Required:
+#   GEMINI_API_KEY
+#   TURSO_DATABASE_URL   (libsql://nutrilog-<username>.turso.io)
+#   TURSO_AUTH_TOKEN
