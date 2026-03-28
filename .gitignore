@@ -35,8 +35,10 @@ logs/
 .next/
 out/
 
-# SQLite database
+# SQLite database (local dev)
 calorie.db
+calorie.db-shm
+calorie.db-wal
 
 # Misc
 *.tmp
